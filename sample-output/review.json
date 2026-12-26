@@ -1,0 +1,36 @@
+{
+  "status": "found",
+  "placeId": "ChIJFSRtpLFQwokROP1exas0wNM",
+  "placeTitle": "Razza",
+  "placeUrl": "https://www.google.com/maps/place/?q=place_id:ChIJFSRtpLFQwokROP1exas0wNM",
+  "placeCategory": "Pizza restaurant",
+  "placeCity": "Jersey City",
+  "placeTotalScore": 4.5,
+  "stars": 5,
+  "text": "Amazing food, great service, and a really cool atmosphere. The bread and butter was incredible, meatballs were delicious and the pizzas were outstanding. Absolutely worth the trip — we’ll definitely be back!",
+  "textTranslated": null,
+  "originalLanguage": "en",
+  "translatedLanguage": null,
+  "publishedAtDate": "2026-09-14T00:00:00.000Z",
+  "reviewOrigin": "Google",
+  "responseFromOwnerText": null,
+  "responseFromOwnerDate": null,
+  "reviewContext": {
+    "Order type": "Dine in",
+    "Reservation": "Reservations recommended",
+    "Group size": "2 people, 3-4 people"
+  },
+  "reviewDetailedRating": {
+    "Food": 5,
+    "Service": 5,
+    "Atmosphere": 5
+  },
+  "reviewId": "(removed from this sample)",
+  "reviewUrl": "(removed from this sample)",
+  "reviewImageUrls": [
+    "(removed from this sample)"
+  ],
+  "name": "(removed from this sample)",
+  "reviewerUrl": "(removed from this sample)",
+  "reviewerPhotoUrl": "(removed from this sample)"
+}
